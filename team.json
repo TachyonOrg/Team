@@ -1,0 +1,119 @@
+{
+  "founder": {
+    "name": "K M Shariat Ullah",
+    "designation": "Founder and Editor",
+    "pathToPhoto": "images/k-m-shariat-ullah.jpg"
+  },
+  "members": [
+    {
+      "name": "Mahmudul Kabir",
+      "designation": "Associate Editor",
+      "pathToPhoto": "images/mahmudul-kabir.jpg"
+    },
+    {
+      "name": "Md. Nahid Adnan",
+      "designation": "Associate Editor",
+      "pathToPhoto": "images/md-nahid-adnan.jpg"
+    },
+    {
+      "name": "Morium Nira",
+      "designation": "Assistant Editor",
+      "pathToPhoto": "images/morium-nira.jpg"
+    },
+    {
+      "name": "Md Shohedozzaman Basunia",
+      "designation": "Treasurer",
+      "pathToPhoto": "images/md-shohedozzaman-basunia.jpg"
+    },
+    {
+      "name": "S. Mahmud Nabil",
+      "designation": "IT Secretary",
+      "pathToPhoto": "images/s-mahmud-nabil.jpg"
+    },
+    {
+      "name": "Nishat Tasnim",
+      "designation": "Public Relations",
+      "pathToPhoto": "images/nishat-tasnim.jpg"
+    },
+    {
+      "name": "MD. Majedul Islam",
+      "designation": "Study Circle Coordinator",
+      "pathToPhoto": "images/md-majedul-islam.jpg"
+    },
+    {
+      "name": "Alfi Shahrin Poheli",
+      "designation": "Staff Writer",
+      "pathToPhoto": "images/alfi-shahrin-poheli.jpg"
+    },
+    {
+      "name": "Mishkat Noor",
+      "designation": "Staff Writer",
+      "pathToPhoto": "images/mishkat-noor.jpg"
+    },
+    {
+      "name": "Mst. Tahera Siddika",
+      "designation": "Staff Writer",
+      "pathToPhoto": "images/mst-tahera-siddika.jpg"
+    },
+    {
+      "name": "Abdullah Sahal",
+      "designation": "Staff Writer",
+      "pathToPhoto": "images/abdullah-sahal.jpg"
+    },
+    {
+      "name": "Nusrat Jahan",
+      "designation": "Staff Writer",
+      "pathToPhoto": "images/nusrat-jahan.jpg"
+    },
+    {
+      "name": "Shah Ahmed Jubaer",
+      "designation": "Staff Writer",
+      "pathToPhoto": "images/shah-ahmed-jubaer.jpg"
+    },
+    {
+      "name": "Nayeem Ahmed Siyam",
+      "designation": "Staff Writer",
+      "pathToPhoto": "images/nayeem-ahmed-siyam.jpg"
+    },
+    {
+      "name": "Abira Afroz Muna",
+      "designation": "Contributing Writer",
+      "pathToPhoto": "images/abira-afroz-muna.jpg"
+    },
+    {
+      "name": "M. Samiul Hasnat",
+      "designation": "Contributing Writer",
+      "pathToPhoto": "images/m-samiul-hasnat.jpg"
+    },
+    {
+      "name": "Tasnia Rahman Mahi",
+      "designation": "Contributing Writer",
+      "pathToPhoto": "images/tasnia-rahman-mahi.jpg"
+    },
+    {
+      "name": "Khaled Mahmud Munna",
+      "designation": "Contributing Writer",
+      "pathToPhoto": "images/khaled-mahmud-munna.jpg"
+    },
+    {
+      "name": "Manam Ahmed",
+      "designation": "Intern",
+      "pathToPhoto": "images/manam-ahmed.jpg"
+    },
+    {
+      "name": "Md. Munem Shahriar",
+      "designation": "Intern",
+      "pathToPhoto": "images/md-munem-shahriar.jpg"
+    },
+    {
+      "name": "Fahim Ihtesham Sohan",
+      "designation": "Intern",
+      "pathToPhoto": "images/fahim-ihtesham-sohan.jpg"
+    },
+    {
+      "name": "Shafin Mahamood Akash",
+      "designation": "Intern",
+      "pathToPhoto": "images/shafin-mahamood-akash.jpg"
+    }
+  ]
+}
