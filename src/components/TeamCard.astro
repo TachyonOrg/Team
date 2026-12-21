@@ -1,0 +1,94 @@
+---
+import { Image } from "astro:assets";
+
+interface Props {
+  name: string;
+  designation: string;
+  pathToPhoto: string;
+  featured?: boolean;
+}
+
+const { name, designation, pathToPhoto, featured = false } = Astro.props;
+
+const photos = import.meta.glob<{ default: ImageMetadata }>(
+  "../assets/images/*.{jpg,jpeg,png,webp}",
+  { eager: true },
+);
+const file = pathToPhoto.split("/").pop();
+const photo = Object.entries(photos).find(([path]) => path.endsWith(`/${file}`))?.[1]
+  .default;
+
+if (!photo) {
+  throw new Error(`Photo not found for ${name}: ${pathToPhoto}`);
+}
+---
+
+<figure class:list={["card", { featured }]}>
+  <Image
+    src={photo}
+    alt={name}
+    widths={featured ? [320, 480, 640] : [240, 360, 480]}
+    sizes={featured ? "(min-width: 640px) 288px, 80vw" : "(min-width: 640px) 240px, 45vw"}
+    loading={featured ? "eager" : "lazy"}
+  />
+  <figcaption>
+    <span class="name">{name}</span>
+    <span class="designation">{designation}</span>
+  </figcaption>
+</figure>
+
+<style>
+  .card {
+    margin: 0;
+    background: #fff;
+    border: 1px solid #e6e8eb;
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.06);
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 5 / 6;
+    object-fit: cover;
+    filter: grayscale(1);
+  }
+
+  figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    flex: 1;
+    justify-content: center;
+    padding: 0.75rem 0.5rem;
+    text-align: center;
+    background: #f5f5f5;
+  }
+
+  .name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #111;
+  }
+
+  .designation {
+    font-size: 0.8rem;
+    color: #555;
+  }
+
+  .featured {
+    width: min(100%, 18rem);
+  }
+
+  .featured .name {
+    font-size: 1.3rem;
+  }
+
+  .featured .designation {
+    font-size: 1rem;
+  }
+</style>

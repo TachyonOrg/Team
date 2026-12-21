@@ -1,0 +1,47 @@
+---
+import TeamCard from "./TeamCard.astro";
+
+interface Member {
+  name: string;
+  designation: string;
+  pathToPhoto: string;
+}
+
+interface Props {
+  members: Member[];
+}
+
+const { members } = Astro.props;
+---
+
+<ul class="grid">
+  {
+    members.map((member) => (
+      <li>
+        <TeamCard {...member} />
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+  }
+
+  li {
+    display: grid;
+  }
+
+  @media (min-width: 640px) {
+    .grid {
+      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+    }
+  }
+</style>

@@ -1,0 +1,21 @@
+{
+  "name": "team",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TachyonOrg/Team.git"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/TachyonOrg/Team/issues"
+  },
+  "homepage": "https://github.com/TachyonOrg/Team#readme",
+  "dependencies": {
+    "astro": "^7.5.2"
+  }
+}
