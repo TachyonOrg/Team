@@ -26,8 +26,14 @@ const style = [...html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/g)]
   .join("\n")
   .replace(/(^|\})body\{[^}]*\}/g, "$1");
 
-const body = html
-  .match(/<body[^>]*>([\s\S]*)<\/body>/)[1]
+// Only the founder section and the team grid; the theme supplies the page
+// container and title.
+const main = html.match(/<body[^>]*>([\s\S]*)<\/body>/)[1];
+const founder = main.match(/<section class="founder"[\s\S]*?<\/section>/)?.[0];
+const grid = main.match(/<ul class="grid"[\s\S]*?<\/ul>/)?.[0];
+if (!founder || !grid) throw new Error("Could not find .founder section or .grid list in dist/index.html");
+
+const body = `${founder}\n${grid}`
   .replace(/(src|srcset)="([^"]*)"/g, (_, attr, val) =>
     `${attr}="${val.replace(/(^|,\s*)\/_astro\//g, `$1${assetBase}/_astro/`)}"`,
   );
