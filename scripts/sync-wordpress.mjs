@@ -24,7 +24,7 @@ const style = [...html.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/g)]
   .map((m) => m[1])
   // Drop the page-level body rule so we don't restyle the WordPress theme.
   .join("\n")
-  .replace(/(^|\})body\{[^}]*\}/g, "$1");
+  .replace(/(?<=^|\})(?:html\.dark )?body\{[^}]*\}/g, "");
 
 // Only the founder section and the team grid; the theme supplies the page
 // container and title.

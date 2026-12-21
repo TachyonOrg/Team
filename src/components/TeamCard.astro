@@ -93,4 +93,27 @@ if (!photo) {
   .featured .designation {
     font-size: 1rem;
   }
+
+  /* Dark mode: the host site toggles <html class="dark"> */
+  :global(html.dark) .card {
+    background: #1e293b;
+    border-color: #334155;
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.5);
+  }
+
+  :global(html.dark) .card img {
+    filter: grayscale(1) brightness(0.92);
+  }
+
+  :global(html.dark) figcaption {
+    background: #1e293b;
+  }
+
+  :global(html.dark) .name {
+    color: #f1f5f9;
+  }
+
+  :global(html.dark) .designation {
+    color: #94a3b8;
+  }
 </style>
