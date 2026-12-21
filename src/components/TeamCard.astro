@@ -11,7 +11,7 @@ interface Props {
 const { name, designation, pathToPhoto, featured = false } = Astro.props;
 
 const photos = import.meta.glob<{ default: ImageMetadata }>(
-  "../assets/images/*.{jpg,jpeg,png,webp}",
+  "../assets/images/*.webp",
   { eager: true },
 );
 const file = pathToPhoto.split("/").pop();
