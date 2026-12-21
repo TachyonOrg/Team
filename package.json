@@ -17,5 +17,6 @@
   "homepage": "https://github.com/TachyonOrg/Team#readme",
   "dependencies": {
     "astro": "^7.5.2"
-  }
+  },
+  "packageManager": "pnpm@12.30.1"
 }
