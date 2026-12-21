@@ -31,7 +31,13 @@ const { members } = Astro.props;
     padding: 0;
     display: grid;
     gap: 1rem;
-    grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @media (min-width: 368px) {
+    .grid {
+      grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+    }
   }
 
   li {
